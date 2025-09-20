@@ -1,0 +1,28 @@
+from copy import deepcopy
+
+num = [7, 2, 5]
+num.append(4)
+print(num)
+num.insert(1, 10)
+print(num)
+sp = [1, 1, 1]
+num.extend(sp)
+print(num)
+num.remove(7)
+print(num)
+num.pop(6)
+print(num)
+num.sort()
+print(num)
+num.reverse()
+print(num)
+dva = num.count(2)
+print(dva)
+ind = num.index(1)
+print(ind)
+copi = num.copy()
+print(copi)
+copi1 = deepcopy(num)
+print(copi1)
+num.clear()
+print(num)
